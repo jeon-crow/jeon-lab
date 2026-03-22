@@ -1,0 +1,17 @@
+QUANTNBA PRO - RUN IN COLAB
+
+1. Upload file zip project ke Colab
+2. Extract zip
+3. Masuk ke folder project
+4. Install dependency:
+   pip install flask flask-cors flask-socketio requests joblib numpy nba_api
+5. Jalankan server:
+   nohup env PORT=5001 python server.py > server.log 2>&1 &
+6. Buka dashboard:
+   /full?nocache=1
+
+Catatan:
+- Project memakai mode produksi stabil
+- ESPN dan Polymarket adalah sumber utama
+- nba_api bersifat best effort
+- recency otomatis dimatikan untuk stabilitas

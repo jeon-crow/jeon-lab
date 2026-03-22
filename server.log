@@ -1,0 +1,166 @@
+2026-03-22 06:02:21,587 INFO NumExpr defaulting to 2 threads.
+2026-03-22 06:02:22,369 INFO [ML] Loaded | Brier: 0.1981 | Source: demo
+2026-03-22 06:02:22,945 INFO [Poller] ESPN score poller started (20s interval)
+2026-03-22 06:02:22,945 INFO [BOOT] BASE_DIR=/content/final_release
+2026-03-22 06:02:22,945 INFO [BOOT] STATIC_DIR=/content/final_release/static
+2026-03-22 06:02:22,947 INFO [BOOT] index.html exists=True
+2026-03-22 06:02:22,947 INFO [BOOT] index_full.html exists=True
+2026-03-22 06:02:22,947 WARNING Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Serving Flask app 'server'
+ * Debug mode: off
+2026-03-22 06:02:22,968 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-03-22 06:02:22,968 INFO [33mPress CTRL+C to quit[0m
+2026-03-22 06:02:34,160 INFO 127.0.0.1 - - [22/Mar/2026 06:02:34] "HEAD /full HTTP/1.1" 200 -
+2026-03-22 06:02:36,308 INFO 127.0.0.1 - - [22/Mar/2026 06:02:36] "GET / HTTP/1.1" 200 -
+2026-03-22 06:02:36,683 INFO 127.0.0.1 - - [22/Mar/2026 06:02:36] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-03-22 06:02:36,688 INFO 127.0.0.1 - - [22/Mar/2026 06:02:36] "GET /static/js/config.js HTTP/1.1" 200 -
+2026-03-22 06:02:37,749 INFO 127.0.0.1 - - [22/Mar/2026 06:02:37] "GET /api/health HTTP/1.1" 200 -
+2026-03-22 06:02:38,850 INFO 127.0.0.1 - - [22/Mar/2026 06:02:38] "GET /static/index_full.html HTTP/1.1" 200 -
+2026-03-22 06:02:39,374 INFO 127.0.0.1 - - [22/Mar/2026 06:02:39] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-03-22 06:02:39,377 INFO 127.0.0.1 - - [22/Mar/2026 06:02:39] "GET /static/js/config.js?v=1773993781 HTTP/1.1" 200 -
+2026-03-22 06:02:39,380 INFO 127.0.0.1 - - [22/Mar/2026 06:02:39] "GET /static/js/data.js?v=1773993781 HTTP/1.1" 200 -
+2026-03-22 06:02:39,384 INFO 127.0.0.1 - - [22/Mar/2026 06:02:39] "GET /static/js/model.js?v=final HTTP/1.1" 200 -
+2026-03-22 06:02:39,387 INFO 127.0.0.1 - - [22/Mar/2026 06:02:39] "GET /static/js/ui.js?v=final HTTP/1.1" 200 -
+2026-03-22 06:02:39,392 INFO 127.0.0.1 - - [22/Mar/2026 06:02:39] "GET /static/js/systems.js?v=1773993781 HTTP/1.1" 200 -
+2026-03-22 06:02:39,399 INFO 127.0.0.1 - - [22/Mar/2026 06:02:39] "GET /static/js/kelly.js?v=1773993781 HTTP/1.1" 200 -
+2026-03-22 06:02:39,404 INFO 127.0.0.1 - - [22/Mar/2026 06:02:39] "GET /static/js/ws.js?v=final HTTP/1.1" 200 -
+2026-03-22 06:02:39,407 INFO 127.0.0.1 - - [22/Mar/2026 06:02:39] "GET /static/js/tests.js?v=1773993781 HTTP/1.1" 200 -
+2026-03-22 06:02:39,408 INFO 127.0.0.1 - - [22/Mar/2026 06:02:39] "GET /static/js/app.js?v=1773993781 HTTP/1.1" 200 -
+2026-03-22 06:02:39,410 INFO 127.0.0.1 - - [22/Mar/2026 06:02:39] "GET /static/js/backtest.js?v=1773993781 HTTP/1.1" 200 -
+2026-03-22 06:02:39,413 INFO 127.0.0.1 - - [22/Mar/2026 06:02:39] "GET /static/js/api.js?v=prod-stable HTTP/1.1" 200 -
+2026-03-22 06:02:39,943 INFO 127.0.0.1 - - [22/Mar/2026 06:02:39] "GET /api/status HTTP/1.1" 200 -
+2026-03-22 06:02:40,252 INFO 127.0.0.1 - - [22/Mar/2026 06:02:40] "GET /api/ml/info HTTP/1.1" 200 -
+2026-03-22 06:02:40,431 INFO 127.0.0.1 - - [22/Mar/2026 06:02:40] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:02:41,147 INFO 127.0.0.1 - - [22/Mar/2026 06:02:41] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:02:45,103 INFO 127.0.0.1 - - [22/Mar/2026 06:02:45] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:02:45,667 INFO 127.0.0.1 - - [22/Mar/2026 06:02:45] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:02:46,143 INFO 127.0.0.1 - - [22/Mar/2026 06:02:46] "POST /api/ml/batch HTTP/1.1" 200 -
+2026-03-22 06:03:46,582 INFO 127.0.0.1 - - [22/Mar/2026 06:03:46] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:03:47,634 INFO 127.0.0.1 - - [22/Mar/2026 06:03:47] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:03:47,644 INFO 127.0.0.1 - - [22/Mar/2026 06:03:47] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:03:48,261 INFO 127.0.0.1 - - [22/Mar/2026 06:03:48] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:03:49,895 INFO 127.0.0.1 - - [22/Mar/2026 06:03:49] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:04:50,299 INFO 127.0.0.1 - - [22/Mar/2026 06:04:50] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:04:51,238 INFO 127.0.0.1 - - [22/Mar/2026 06:04:51] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:04:51,841 INFO 127.0.0.1 - - [22/Mar/2026 06:04:51] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:04:51,846 INFO 127.0.0.1 - - [22/Mar/2026 06:04:51] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:04:53,548 INFO 127.0.0.1 - - [22/Mar/2026 06:04:53] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:05:54,130 INFO 127.0.0.1 - - [22/Mar/2026 06:05:54] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:05:55,482 INFO 127.0.0.1 - - [22/Mar/2026 06:05:55] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:05:55,484 INFO 127.0.0.1 - - [22/Mar/2026 06:05:55] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:05:55,530 INFO 127.0.0.1 - - [22/Mar/2026 06:05:55] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:05:57,203 INFO 127.0.0.1 - - [22/Mar/2026 06:05:57] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:06:57,622 INFO 127.0.0.1 - - [22/Mar/2026 06:06:57] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:06:58,354 INFO 127.0.0.1 - - [22/Mar/2026 06:06:58] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:06:58,388 INFO 127.0.0.1 - - [22/Mar/2026 06:06:58] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:06:58,988 INFO 127.0.0.1 - - [22/Mar/2026 06:06:58] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:07:00,092 INFO 127.0.0.1 - - [22/Mar/2026 06:07:00] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:08:23,551 INFO 127.0.0.1 - - [22/Mar/2026 06:08:23] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:08:24,269 INFO 127.0.0.1 - - [22/Mar/2026 06:08:24] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:08:24,286 INFO 127.0.0.1 - - [22/Mar/2026 06:08:24] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:08:25,938 INFO 127.0.0.1 - - [22/Mar/2026 06:08:25] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:08:27,880 INFO 127.0.0.1 - - [22/Mar/2026 06:08:27] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:09:28,324 INFO 127.0.0.1 - - [22/Mar/2026 06:09:28] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:09:29,230 INFO 127.0.0.1 - - [22/Mar/2026 06:09:29] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:09:29,232 INFO 127.0.0.1 - - [22/Mar/2026 06:09:29] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:09:29,234 INFO 127.0.0.1 - - [22/Mar/2026 06:09:29] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:09:30,659 INFO 127.0.0.1 - - [22/Mar/2026 06:09:30] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:11:21,471 INFO 127.0.0.1 - - [22/Mar/2026 06:11:21] "[35m[1mGET /socket.io/?EIO=4&transport=websocket HTTP/1.1[0m" 500 -
+2026-03-22 06:11:21,483 ERROR Error on request:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/dist-packages/werkzeug/serving.py", line 370, in run_wsgi
+    execute(self.server.app)
+  File "/usr/local/lib/python3.12/dist-packages/werkzeug/serving.py", line 336, in execute
+    write(b"")
+  File "/usr/local/lib/python3.12/dist-packages/werkzeug/serving.py", line 261, in write
+    assert status_set is not None, "write() before start_response"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: write() before start_response
+2026-03-22 06:11:38,090 INFO 127.0.0.1 - - [22/Mar/2026 06:11:38] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:11:38,966 INFO 127.0.0.1 - - [22/Mar/2026 06:11:38] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:11:38,973 INFO 127.0.0.1 - - [22/Mar/2026 06:11:38] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:11:39,001 INFO 127.0.0.1 - - [22/Mar/2026 06:11:39] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:11:41,417 INFO 127.0.0.1 - - [22/Mar/2026 06:11:41] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:12:08,183 INFO 127.0.0.1 - - [22/Mar/2026 06:12:08] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:12:08,790 INFO 127.0.0.1 - - [22/Mar/2026 06:12:08] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:12:08,792 INFO 127.0.0.1 - - [22/Mar/2026 06:12:08] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:12:08,798 INFO 127.0.0.1 - - [22/Mar/2026 06:12:08] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:12:08,801 INFO 127.0.0.1 - - [22/Mar/2026 06:12:08] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:13:41,455 INFO 127.0.0.1 - - [22/Mar/2026 06:13:41] "[35m[1mGET /socket.io/?EIO=4&transport=websocket HTTP/1.1[0m" 500 -
+2026-03-22 06:13:41,465 ERROR Error on request:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/dist-packages/werkzeug/serving.py", line 370, in run_wsgi
+    execute(self.server.app)
+  File "/usr/local/lib/python3.12/dist-packages/werkzeug/serving.py", line 336, in execute
+    write(b"")
+  File "/usr/local/lib/python3.12/dist-packages/werkzeug/serving.py", line 261, in write
+    assert status_set is not None, "write() before start_response"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: write() before start_response
+2026-03-22 06:13:53,509 INFO 127.0.0.1 - - [22/Mar/2026 06:13:53] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:13:54,490 INFO 127.0.0.1 - - [22/Mar/2026 06:13:54] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:13:55,117 INFO 127.0.0.1 - - [22/Mar/2026 06:13:55] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:13:56,709 INFO 127.0.0.1 - - [22/Mar/2026 06:13:56] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:13:58,543 INFO 127.0.0.1 - - [22/Mar/2026 06:13:58] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:14:48,613 INFO 127.0.0.1 - - [22/Mar/2026 06:14:48] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:14:49,659 INFO 127.0.0.1 - - [22/Mar/2026 06:14:49] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:14:50,360 INFO 127.0.0.1 - - [22/Mar/2026 06:14:50] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:14:50,365 INFO 127.0.0.1 - - [22/Mar/2026 06:14:50] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:14:51,910 INFO 127.0.0.1 - - [22/Mar/2026 06:14:51] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:15:53,261 INFO 127.0.0.1 - - [22/Mar/2026 06:15:53] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:15:54,343 INFO 127.0.0.1 - - [22/Mar/2026 06:15:54] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:15:54,349 INFO 127.0.0.1 - - [22/Mar/2026 06:15:54] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:15:55,034 INFO 127.0.0.1 - - [22/Mar/2026 06:15:55] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:15:57,020 INFO 127.0.0.1 - - [22/Mar/2026 06:15:57] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:16:58,247 INFO 127.0.0.1 - - [22/Mar/2026 06:16:58] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:16:59,234 INFO 127.0.0.1 - - [22/Mar/2026 06:16:59] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:16:59,235 INFO 127.0.0.1 - - [22/Mar/2026 06:16:59] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:16:59,851 INFO 127.0.0.1 - - [22/Mar/2026 06:16:59] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:17:00,517 INFO 127.0.0.1 - - [22/Mar/2026 06:17:00] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:17:47,380 INFO 127.0.0.1 - - [22/Mar/2026 06:17:47] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:17:48,436 INFO 127.0.0.1 - - [22/Mar/2026 06:17:48] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:17:48,456 INFO 127.0.0.1 - - [22/Mar/2026 06:17:48] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:17:49,161 INFO 127.0.0.1 - - [22/Mar/2026 06:17:49] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:17:50,960 INFO 127.0.0.1 - - [22/Mar/2026 06:17:50] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:18:52,278 INFO 127.0.0.1 - - [22/Mar/2026 06:18:52] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:18:53,270 INFO 127.0.0.1 - - [22/Mar/2026 06:18:53] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:18:53,881 INFO 127.0.0.1 - - [22/Mar/2026 06:18:53] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:18:53,887 INFO 127.0.0.1 - - [22/Mar/2026 06:18:53] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:18:55,059 INFO 127.0.0.1 - - [22/Mar/2026 06:18:55] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:21:21,451 INFO 127.0.0.1 - - [22/Mar/2026 06:21:21] "[35m[1mGET /socket.io/?EIO=4&transport=websocket HTTP/1.1[0m" 500 -
+2026-03-22 06:21:21,462 ERROR Error on request:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/dist-packages/werkzeug/serving.py", line 370, in run_wsgi
+    execute(self.server.app)
+  File "/usr/local/lib/python3.12/dist-packages/werkzeug/serving.py", line 336, in execute
+    write(b"")
+  File "/usr/local/lib/python3.12/dist-packages/werkzeug/serving.py", line 261, in write
+    assert status_set is not None, "write() before start_response"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: write() before start_response
+2026-03-22 06:22:18,930 INFO 127.0.0.1 - - [22/Mar/2026 06:22:18] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:22:19,939 INFO 127.0.0.1 - - [22/Mar/2026 06:22:19] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:22:20,597 INFO 127.0.0.1 - - [22/Mar/2026 06:22:20] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:22:22,946 INFO 127.0.0.1 - - [22/Mar/2026 06:22:22] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:22:23,912 INFO 127.0.0.1 - - [22/Mar/2026 06:22:23] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:23:24,720 INFO 127.0.0.1 - - [22/Mar/2026 06:23:24] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:23:25,611 INFO 127.0.0.1 - - [22/Mar/2026 06:23:25] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:23:25,614 INFO 127.0.0.1 - - [22/Mar/2026 06:23:25] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:23:25,642 INFO 127.0.0.1 - - [22/Mar/2026 06:23:25] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:23:27,197 INFO 127.0.0.1 - - [22/Mar/2026 06:23:27] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:25:00,367 INFO 127.0.0.1 - - [22/Mar/2026 06:25:00] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:25:01,335 INFO 127.0.0.1 - - [22/Mar/2026 06:25:01] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:25:01,336 INFO 127.0.0.1 - - [22/Mar/2026 06:25:01] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:25:01,361 INFO 127.0.0.1 - - [22/Mar/2026 06:25:01] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:25:04,138 INFO 127.0.0.1 - - [22/Mar/2026 06:25:04] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:25:41,605 INFO 127.0.0.1 - - [22/Mar/2026 06:25:41] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:25:42,477 INFO 127.0.0.1 - - [22/Mar/2026 06:25:42] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:25:42,492 INFO 127.0.0.1 - - [22/Mar/2026 06:25:42] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:25:43,192 INFO 127.0.0.1 - - [22/Mar/2026 06:25:43] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:25:43,194 INFO 127.0.0.1 - - [22/Mar/2026 06:25:43] "GET /api/pm/nba-games HTTP/1.1" 200 -
+2026-03-22 06:26:59,250 INFO 127.0.0.1 - - [22/Mar/2026 06:26:59] "GET /api/espn/schedule HTTP/1.1" 200 -
+2026-03-22 06:27:00,249 INFO 127.0.0.1 - - [22/Mar/2026 06:27:00] "GET /api/espn/injuries HTTP/1.1" 200 -
+2026-03-22 06:27:00,252 INFO 127.0.0.1 - - [22/Mar/2026 06:27:00] "GET /api/nba/teamstats?season=2025-26 HTTP/1.1" 200 -
+2026-03-22 06:27:00,276 INFO 127.0.0.1 - - [22/Mar/2026 06:27:00] "GET /api/espn/scoreboard HTTP/1.1" 200 -
+2026-03-22 06:27:02,533 INFO 127.0.0.1 - - [22/Mar/2026 06:27:02] "GET /api/pm/nba-games HTTP/1.1" 200 -

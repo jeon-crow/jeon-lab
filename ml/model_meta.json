@@ -1,0 +1,23 @@
+{
+  "features": [
+    "net_rating_diff",
+    "recency_diff",
+    "injury_adj",
+    "home_flag",
+    "rest_diff",
+    "ref_pace_fast",
+    "market_momentum"
+  ],
+  "cv_accuracy": 0.6945,
+  "cv_std": 0.0185,
+  "brier_score": 0.198112,
+  "baseline_brier": 0.248518,
+  "brier_improvement_pct": 20.3,
+  "n_training": 2000,
+  "win_rate": 0.5385,
+  "model_type": "CalibratedLogisticRegression",
+  "trained_at": "20260319_1249",
+  "versioned_path": "ml/nba_model_v20260319_1249.joblib",
+  "data_source": "demo",
+  "season": "2025-26"
+}
